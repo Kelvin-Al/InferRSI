@@ -1,0 +1,30 @@
+{
+  "head_sha": "65fe939df5f6c965e1f02321ea881b4022c8651f",
+  "upstream_base_sha": "b262f684a93355b1c7aaed5d7e419b7430a27ef8",
+  "generator_source_revision": "17f7adc21158f34dae1f2c4978505a9f707366b3",
+  "previous_pr_head": "d77522ace4c071c52e7b41820d97d81a0adbed88",
+  "checks": {
+    "targeted_tests": {
+      "tests": 115,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "skill_index_module_tests": 10,
+    "generator_checks": "generator-checks.json",
+    "changed_file_ruff": "passed",
+    "git_diff_check": "passed",
+    "isolated_wheel": {
+      "wheel": "inferrsi-0.1.dev164+g65fe939df-py3-none-any.whl",
+      "wheel_sha256": "4cf625c66a8617803d26ef76d4f60d24dae3c7da0f83ca396a1f5cbda7c59e5b",
+      "find_rank": 1,
+      "case_revision": "sha256:ba0963a57b75b1e9d4dfad57432dc86a8cb9f655aed3be8c056ff93974131d00",
+      "source_wheel_install_bundle_sha256": {
+        "epd-cold-provisioning.md": "1663d15d0af3c3829c2746601bc51d0f886339f026037962b1b8e2da025fa1c6",
+        "epd-cold-provisioning.json": "68e471335193e2027779e1377ee22e3384f6c3c66034f0a7b7631e1b67d2e245"
+      }
+    },
+    "full_repository_checks": "baseline-comparison.json"
+  },
+  "scope": "Author-executed checks and frozen-data verification for this revision."
+}

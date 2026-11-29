@@ -1,0 +1,29 @@
+{
+  "head": "65fe939df5f6c965e1f02321ea881b4022c8651f",
+  "source_commit": "17f7adc21158f34dae1f2c4978505a9f707366b3",
+  "source_is_ancestor": true,
+  "source_and_head_case_blob": "80d7923c9d505f485d26e9370e86f21fb65831ea",
+  "index_check": {
+    "command": "python tools/build_skill_index.py --source-revision 17f7adc21158f34dae1f2c4978505a9f707366b3 --check",
+    "output": "Compiled catalog inputs match the registered skills",
+    "exit_code": 0
+  },
+  "coverage_check": {
+    "command": "python tools/build_skill_coverage.py --check",
+    "output": "docs\\skill-coverage.md matches its sources",
+    "exit_code": 0
+  },
+  "test_skill_index_module_count": 10,
+  "test_skill_index_tests": [
+    "test_index_cli_reports_unsupported_git_before_reading_objects",
+    "test_complete_index_retains_metadata_states_and_unknown_license",
+    "test_generated_index_matches_current_sources_without_historical_git_objects",
+    "test_committed_source_hashes_preserve_binary_and_newline_bytes",
+    "test_replacement_refs_cannot_rewrite_indexed_source_bytes",
+    "test_index_checks_drift_and_rejects_changed_or_added_source_inputs",
+    "test_repinned_corpus_accepts_a_new_source_revision_at_the_checkout_path",
+    "test_package_index_and_checkout_skill_have_distinct_read_boundaries",
+    "test_index_cli_search_show_context_and_execution_boundary",
+    "test_hardware_filters_include_only_matching_and_shared_skills"
+  ]
+}
