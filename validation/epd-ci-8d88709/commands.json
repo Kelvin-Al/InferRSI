@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "head_sha": "8d887094a14bd345e17afdb5820e0ba43f44b518",
+  "environment": {
+    "python": "3.14.6",
+    "pytest": "9.0.3",
+    "ruff": "0.15.1",
+    "platform": "Windows",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONUTF8": "1"
+  },
+  "targeted": {
+    "cwd": "<clean-checkout>",
+    "argv": ["python", "-m", "pytest", "-o", "addopts=", "--tb=short", "tests/knowledge/test_knowledge_contract.py", "tests/knowledge/test_knowledge_find.py", "tests/knowledge/test_skill_index.py", "tests/knowledge/test_searchspace_index.py", "tests/knowledge/test_find_searchspace.py", "tests/knowledge/test_find_searchspace_display.py", "tests/knowledge/test_skill_coverage_view.py", "tests/apps/test_knowledge_read_ranges.py", "tests/apps/test_mindie_context.py", "tests/apps/test_mindie_project.py", "tests/apps/test_mindie_runtime.py", "-k", "not test_native_find_imports_only_the_observed_navigation", "--basetemp", "<targeted-temp>", "--junitxml=<validation>/targeted.xml"],
+    "exit_code": 0
+  },
+  "unfiltered_targeted": {
+    "description": "Same file selection without -k; focused.xml retains the seven Windows failures.",
+    "exit_code": 1
+  },
+  "broad": {
+    "argv": ["python", "-m", "pytest", "-o", "addopts=", "--tb=short", "tests/knowledge", "tests/apps/test_knowledge_read_ranges.py", "tests/apps/test_apps_knowledge.py", "tests/apps/test_codex_knowledge_search.py", "tests/apps/test_mindie_context.py", "tests/apps/test_mindie_project.py", "tests/apps/test_mindie_runtime.py", "tests/apps/test_service_knowledge_snapshot.py", "--basetemp", "<broad-temp>", "--junitxml=<validation>/related.xml"],
+    "exit_code": 1
+  },
+  "generator_commands": [
+    ["python", "tools/build_skill_index.py", "--source-revision", "17f7adc21158f34dae1f2c4978505a9f707366b3"],
+    ["python", "tools/build_skill_index.py", "--source-revision", "17f7adc21158f34dae1f2c4978505a9f707366b3", "--check"],
+    ["python", "tools/build_skill_coverage.py", "--check"],
+    ["python", "tools/build_skill_coverage.py", "--searchspace-index"],
+    ["python", "tools/build_skill_coverage.py", "--searchspace-index", "--check"]
+  ],
+  "changed_python_ruff": ["python", "-m", "ruff", "check", "tests/apps/test_knowledge_read_ranges.py", "tests/repository/check_installed.py"],
+  "full_ruff_on_each_revision": ["python", "-m", "ruff", "check", "src", "tests", "tools", "--output-format=json"],
+  "base_sha": "647d8691f056977cddca497d95e85c15856e6da7",
+  "baseline_pytest_file_selections": [
+    ["tests/knowledge/test_knowledge_policy_reporting.py", "tests/knowledge/test_local_dream_repo_to_skill.py"],
+    ["tests/knowledge/test_mlc_llm_repo_to_skill.py", "tests/apps/test_mindie_runtime.py", "tests/apps/test_service_knowledge_snapshot.py"],
+    ["tests/knowledge/test_mlx_swift_lm_repo_to_skill.py"]
+  ],
+  "clean_build_and_install": "See clean-wheel-report.json for the executed command sequence and measured checkout/build/install linkage.",
+  "hosted_review_ci": "Not established by these local results."
+}

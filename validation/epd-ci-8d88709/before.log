@@ -1,0 +1,93 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.0.3, pluggy-1.6.0
+rootdir: <head-checkout>
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 22 items
+
+tests\apps\test_knowledge_read_ranges.py F                               [  4%]
+tests\knowledge\test_searchspace_index.py EEEEEEEE...........F.          [100%]
+
+=================================== ERRORS ====================================
+_ ERROR at setup of test_real_matrix_coordinates_never_cross_resource_rows[ascend-graph-mode-positive0-negative0] _
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+_ ERROR at setup of test_real_matrix_coordinates_never_cross_resource_rows[audit-h3-runtime-residency-positive1-negative1] _
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+_ ERROR at setup of test_real_matrix_coordinates_never_cross_resource_rows[audit-llama-runtime-state-positive2-negative2] _
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+_ ERROR at setup of test_real_matrix_coordinates_never_cross_resource_rows[audit-afd-p2p-exchanges-positive3-negative3] _
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+_ ERROR at setup of test_noncovered_owners_keep_their_distinct_states[reason-hopper-kernels-supplementary] _
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+_ ERROR at setup of test_noncovered_owners_keep_their_distinct_states[husky-unknown] _
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+_ ERROR at setup of test_noncovered_owners_keep_their_distinct_states[audit-fixed-workload-claim-not-applicable] _
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+_______ ERROR at setup of test_lookup_requires_root_and_registered_path _______
+tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed
+================================== FAILURES ===================================
+________________ test_scoped_empty_checkout_link_is_audit_only ________________
+tests\apps\test_knowledge_read_ranges.py:128: in test_scoped_empty_checkout_link_is_audit_only
+    argv = [*hit["read_args"], "--resource", "references/empty.md"]
+             ^^^^^^^^^^^^^^^^
+E   KeyError: 'read_args'
+________________ test_generated_file_matches_canonical_sources ________________
+tests\knowledge\test_searchspace_index.py:241: in test_generated_file_matches_canonical_sources
+    assert render_coordinate_index(PROJECT).encode("utf-8") == (PROJECT / INDEX).read_bytes()
+E   assert b'{\n  "schem...]]}\n  }\n}\n' == b'{\n  "schem...]]}\n  }\n}\n'
+E
+E     At index 255 diff: b'7' != b'8'
+E     Use -v to get more diff
+----- generated xml file: <validation>\before.xml -----
+=========================== short test summary info ===========================
+FAILED tests/apps/test_knowledge_read_ranges.py::test_scoped_empty_checkout_link_is_audit_only
+FAILED tests/knowledge/test_searchspace_index.py::test_generated_file_matches_canonical_sources
+ERROR tests/knowledge/test_searchspace_index.py::test_real_matrix_coordinates_never_cross_resource_rows[ascend-graph-mode-positive0-negative0]
+ERROR tests/knowledge/test_searchspace_index.py::test_real_matrix_coordinates_never_cross_resource_rows[audit-h3-runtime-residency-positive1-negative1]
+ERROR tests/knowledge/test_searchspace_index.py::test_real_matrix_coordinates_never_cross_resource_rows[audit-llama-runtime-state-positive2-negative2]
+ERROR tests/knowledge/test_searchspace_index.py::test_real_matrix_coordinates_never_cross_resource_rows[audit-afd-p2p-exchanges-positive3-negative3]
+ERROR tests/knowledge/test_searchspace_index.py::test_noncovered_owners_keep_their_distinct_states[reason-hopper-kernels-supplementary]
+ERROR tests/knowledge/test_searchspace_index.py::test_noncovered_owners_keep_their_distinct_states[husky-unknown]
+ERROR tests/knowledge/test_searchspace_index.py::test_noncovered_owners_keep_their_distinct_states[audit-fixed-workload-claim-not-applicable]
+ERROR tests/knowledge/test_searchspace_index.py::test_lookup_requires_root_and_registered_path
+=================== 2 failed, 12 passed, 8 errors in 6.29s ====================

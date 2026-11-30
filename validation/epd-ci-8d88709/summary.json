@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "head_sha": "8d887094a14bd345e17afdb5820e0ba43f44b518",
+  "base_sha": "647d8691f056977cddca497d95e85c15856e6da7",
+  "previous_pr_head": "65fe939df5f6c965e1f02321ea881b4022c8651f",
+  "environment": {
+    "platform": "Windows",
+    "python": "3.14.6",
+    "pytest": "9.0.3"
+  },
+  "targeted": {
+    "tests": 245,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "failed_nodes": []
+  },
+  "unfiltered_targeted": {
+    "tests": 252,
+    "failures": 7,
+    "errors": 0,
+    "skipped": 0,
+    "failed_nodes": [
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[empty]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[failed]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[hits]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[incomplete]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[legacy]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[malformed]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[truncated]"
+    ]
+  },
+  "targeted_deselection": "Seven Windows directory-rename failures reproduced on main; see unfiltered run and baseline comparison.",
+  "broad_knowledge_and_apps": {
+    "tests": 2055,
+    "failures": 15,
+    "errors": 10,
+    "skipped": 8,
+    "failed_nodes": [
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[empty]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[failed]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[hits]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[incomplete]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[legacy]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[malformed]",
+      "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[truncated]",
+      "tests.apps.test_service_knowledge_snapshot::test_missing_retained_attachment_never_falls_back_to_current_package",
+      "tests.apps.test_service_knowledge_snapshot::test_service_old_search_keeps_history_but_cannot_claim_current_bytes",
+      "tests.apps.test_service_knowledge_snapshot::test_service_reads_and_continuations_keep_the_find_source",
+      "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_final_own_failure_overrides_previous_green",
+      "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_main_push_stays_global_failure",
+      "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_missing_final_report_cannot_reuse_previous_green",
+      "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_no_early_exit_and_other_pr_failure_only_warns",
+      "tests.knowledge.test_local_dream_repo_to_skill::test_helper_cli_regular_input_help_and_private_errors",
+      "tests.knowledge.test_mlc_llm_repo_to_skill::test_helper_cli_invalid_json_and_caps[ -artifact-contract]",
+      "tests.knowledge.test_mlc_llm_repo_to_skill::test_helper_cli_invalid_json_and_caps[ -metal-build-runtime]",
+      "tests.knowledge.test_mlc_llm_repo_to_skill::test_helper_cli_invalid_json_and_caps[ -runtime-kv-limits]",
+      "tests.knowledge.test_mlx_swift_lm_repo_to_skill::test_mlx_swift_helpers_cli_bad_json_is_bounded_without_echo_or_traceback[ -gated-delta-contract]",
+      "tests.knowledge.test_mlx_swift_lm_repo_to_skill::test_mlx_swift_helpers_cli_bad_json_is_bounded_without_echo_or_traceback[ -generation-lifecycle]"
+    ]
+  },
+  "base_platform_comparison": {
+    "base-platform.xml": {
+      "tests": 86,
+      "failures": 5,
+      "errors": 0,
+      "skipped": 0,
+      "failed_nodes": [
+        "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_final_own_failure_overrides_previous_green",
+        "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_main_push_stays_global_failure",
+        "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_missing_final_report_cannot_reuse_previous_green",
+        "tests.knowledge.test_knowledge_policy_reporting.RunnerTests::test_no_early_exit_and_other_pr_failure_only_warns",
+        "tests.knowledge.test_local_dream_repo_to_skill::test_helper_cli_regular_input_help_and_private_errors"
+      ]
+    },
+    "base-extra.xml": {
+      "tests": 280,
+      "failures": 10,
+      "errors": 6,
+      "skipped": 0,
+      "failed_nodes": [
+        "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[empty]",
+        "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[failed]",
+        "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[hits]",
+        "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[incomplete]",
+        "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[legacy]",
+        "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[malformed]",
+        "tests.apps.test_mindie_runtime::test_native_find_imports_only_the_observed_navigation[truncated]",
+        "tests.apps.test_service_knowledge_snapshot::test_missing_retained_attachment_never_falls_back_to_current_package",
+        "tests.apps.test_service_knowledge_snapshot::test_service_old_search_keeps_history_but_cannot_claim_current_bytes",
+        "tests.apps.test_service_knowledge_snapshot::test_service_reads_and_continuations_keep_the_find_source",
+        "tests.knowledge.test_mlc_llm_repo_to_skill::test_helper_cli_invalid_json_and_caps[ -artifact-contract]",
+        "tests.knowledge.test_mlc_llm_repo_to_skill::test_helper_cli_invalid_json_and_caps[ -metal-build-runtime]",
+        "tests.knowledge.test_mlc_llm_repo_to_skill::test_helper_cli_invalid_json_and_caps[ -runtime-kv-limits]"
+      ]
+    },
+    "base-mlx.xml": {
+      "tests": 236,
+      "failures": 0,
+      "errors": 4,
+      "skipped": 0,
+      "failed_nodes": [
+        "tests.knowledge.test_mlx_swift_lm_repo_to_skill::test_mlx_swift_helpers_cli_bad_json_is_bounded_without_echo_or_traceback[ -gated-delta-contract]",
+        "tests.knowledge.test_mlx_swift_lm_repo_to_skill::test_mlx_swift_helpers_cli_bad_json_is_bounded_without_echo_or_traceback[ -generation-lifecycle]"
+      ]
+    }
+  },
+  "same_failed_nodes_on_base_and_head": true,
+  "ruff": {
+    "base_sha": "647d8691f056977cddca497d95e85c15856e6da7",
+    "head_sha": "8d887094a14bd345e17afdb5820e0ba43f44b518",
+    "base_count": 203,
+    "head_count": 203,
+    "identical_diagnostics": true
+  },
+  "generator_checks": {
+    "catalog_source_revision": "17f7adc21158f34dae1f2c4978505a9f707366b3",
+    "compiled_catalog_regenerated": true,
+    "compiled_catalog_check": 0,
+    "skill_coverage_check": 0,
+    "searchspace_index_regenerated": true,
+    "searchspace_index_check": 0
+  },
+  "changed_python_ruff_exit": 0,
+  "git_diff_check_exit": 0,
+  "installed_resource_count": 779,
+  "installed_resource_inventory_sha256": "7b46950d07dbf129c3129cf8001d80f83602ad1f0b92ec676726f5653723e403",
+  "clean_wheel_report": "clean-wheel-report.json",
+  "unchanged_epd_case_sources": true,
+  "new_agent_or_gpu_experiment": false,
+  "limitations": [
+    "Author-executed local checks, not independent reproduction.",
+    "Linux Review CI Python 3.10/3.11 has not been rerun for this revision by this record.",
+    "This broad selection is not the entire repository pytest suite.",
+    "The broader selection reports 15 failures and 10 errors; all failing node IDs reproduce on the current main baseline.",
+    "All 203 F811 Ruff diagnostics match current main; changed Python files pass.",
+    "The first default sdist-to-wheel build hit Windows path length limits; retained separately.",
+    "The successful retry built both sdist and wheel explicitly from the clean source checkout.",
+    "Local paths have been replaced with labelled placeholders in retained text artifacts.",
+    "Formal serving campaign acceptance remains INCONCLUSIVE."
+  ]
+}

@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.0.3, pluggy-1.6.0
+rootdir: <work>\source
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 252 items / 7 deselected / 245 selected
+
+tests\knowledge\test_knowledge_contract.py ..............                [  5%]
+tests\knowledge\test_knowledge_find.py ................................. [ 19%]
+........................................                                 [ 35%]
+tests\knowledge\test_skill_index.py ..........                           [ 39%]
+tests\knowledge\test_searchspace_index.py .....................          [ 48%]
+tests\knowledge\test_find_searchspace.py ........................        [ 57%]
+tests\knowledge\test_find_searchspace_display.py ......                  [ 60%]
+tests\knowledge\test_skill_coverage_view.py ..................           [ 67%]
+tests\apps\test_knowledge_read_ranges.py ........                        [ 71%]
+tests\apps\test_mindie_context.py .....................                  [ 79%]
+tests\apps\test_mindie_project.py .                                      [ 80%]
+tests\apps\test_mindie_runtime.py ...................................... [ 95%]
+...........                                                              [100%]
+
+---- generated xml file: <validation>\targeted.xml ----
+================ 245 passed, 7 deselected in 148.27s (0:02:28) ================

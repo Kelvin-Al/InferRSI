@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "requested_revision": "8d887094a14bd345e17afdb5820e0ba43f44b518",
+  "python": "3.14.6",
+  "platform": "Windows",
+  "scope": "Author-executed CPU/package validation; no GPU or efficacy rerun.",
+  "commands": [
+    {
+      "name": "clone",
+      "argv": [
+        "git",
+        "-c",
+        "core.longpaths=true",
+        "clone",
+        "--shared",
+        "--no-checkout",
+        "<source-git>",
+        "<work>\\source"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "clone.log"
+    },
+    {
+      "name": "checkout",
+      "argv": [
+        "git",
+        "checkout",
+        "--detach",
+        "8d887094a14bd345e17afdb5820e0ba43f44b518"
+      ],
+      "cwd": "<work>\\source",
+      "exit_code": 0,
+      "log": "checkout.log"
+    },
+    {
+      "name": "head",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<work>\\source",
+      "exit_code": 0,
+      "log": "head.log"
+    },
+    {
+      "name": "pre-build-status",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--ignored"
+      ],
+      "cwd": "<work>\\source",
+      "exit_code": 0,
+      "log": "pre-build-status.log"
+    },
+    {
+      "name": "create-builder",
+      "argv": [
+        "<user-home>\\anaconda3\\python.exe",
+        "-m",
+        "venv",
+        "<work>\\builder"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "create-builder.log"
+    },
+    {
+      "name": "build-dependencies",
+      "argv": [
+        "<work>\\builder\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "build",
+        "setuptools>=80",
+        "setuptools-scm>=8",
+        "wheel"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "build-dependencies.log"
+    },
+    {
+      "name": "build-dependencies-freeze",
+      "argv": [
+        "<work>\\builder\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "freeze",
+        "--all"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "build-dependencies-freeze.log"
+    },
+    {
+      "name": "build",
+      "argv": [
+        "<work>\\builder\\Scripts\\python.exe",
+        "-m",
+        "build",
+        "--no-isolation",
+        "--sdist",
+        "--wheel",
+        "--outdir",
+        "<work>\\dist"
+      ],
+      "cwd": "<work>\\source",
+      "exit_code": 0,
+      "log": "build.log"
+    },
+    {
+      "name": "create-install-env",
+      "argv": [
+        "<user-home>\\anaconda3\\python.exe",
+        "-m",
+        "venv",
+        "<work>\\installed"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "create-install-env.log"
+    },
+    {
+      "name": "install-core",
+      "argv": [
+        "<work>\\installed\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "<work>\\dist\\inferrsi-0.1.dev169+g8d887094a-py3-none-any.whl"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "install-core.log"
+    },
+    {
+      "name": "installed-dependencies",
+      "argv": [
+        "<work>\\installed\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "freeze",
+        "--all"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "installed-dependencies.log"
+    },
+    {
+      "name": "installed-core-smoke",
+      "argv": [
+        "<work>\\installed\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "<work>\\check_installed.py"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "installed-core-smoke.log"
+    },
+    {
+      "name": "installed-epd-find-read",
+      "argv": [
+        "<work>\\installed\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "<work>\\epd_probe.py",
+        "<work>\\source",
+        "<work>\\dist\\inferrsi-0.1.dev169+g8d887094a-py3-none-any.whl"
+      ],
+      "cwd": "<work>",
+      "exit_code": 0,
+      "log": "installed-epd-find-read.log"
+    }
+  ],
+  "measured_revision": "8d887094a14bd345e17afdb5820e0ba43f44b518",
+  "pre_build_status": "",
+  "committed_files": {
+    "docs/searchspace-index.json": "4575be53dc6d62f7794a0a4dea48c4fbc3ea176b039789152a421b3399ab8c42",
+    "tests/apps/test_knowledge_read_ranges.py": "b3cb9d1abc578b3929b7cd14826ea9474adc79ead4ce8857e954f8fd1f93cb6a",
+    "tests/repository/check_installed.py": "95ff9568d013811112ad0853f48f58b27dafe342a433ccf0b98930413168592d",
+    "src/inferrsi/knowledge/data/skill_library/_compiled/inputs.json": "a5dcfc6f7136ef62d99c29530958f0ed0dd27dac81024c2cd5f680cd0e46dc4a",
+    "src/inferrsi/knowledge/data/skill_library/_compiled/_provenance.json": "01ff07cebefbf44826c76055a941597c0cd3db7b9532f74886e3af716dcf114e"
+  },
+  "wheel": {
+    "name": "inferrsi-0.1.dev169+g8d887094a-py3-none-any.whl",
+    "sha256": "a763378128f6420bb1bfbfd022aa32d0de1d98cf13a8ec719970de5db04d1403"
+  },
+  "sdist": {
+    "name": "inferrsi-0.1.dev169+g8d887094a.tar.gz",
+    "sha256": "cac05ee2bf7af49b574b5a27eaf5bfaf70b4b4fabb04d747eff3d5a018402d81"
+  },
+  "installed_epd": {
+    "find_rank": 1,
+    "case_id": "case.epd-cold-provisioning",
+    "bundle_revision": "sha256:ba0963a57b75b1e9d4dfad57432dc86a8cb9f655aed3be8c056ff93974131d00",
+    "opened_revision": "sha256:ba0963a57b75b1e9d4dfad57432dc86a8cb9f655aed3be8c056ff93974131d00",
+    "resource_sha256": {
+      "epd-cold-provisioning.md": "1663d15d0af3c3829c2746601bc51d0f886339f026037962b1b8e2da025fa1c6",
+      "epd-cold-provisioning.json": "68e471335193e2027779e1377ee22e3384f6c3c66034f0a7b7631e1b67d2e245"
+    },
+    "imported_package": "<work>\\installed\\Lib\\site-packages\\inferrsi\\__init__.py"
+  },
+  "result": "PASS"
+}

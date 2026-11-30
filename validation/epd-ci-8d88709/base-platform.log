@@ -1,0 +1,83 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.0.3, pluggy-1.6.0
+rootdir: <base-checkout>
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 60 items
+
+tests\knowledge\test_knowledge_policy_reporting.py ....................F [ 35%]
+FFF                                                                      [ 40%]
+tests\knowledge\test_local_dream_repo_to_skill.py ...................... [ 76%]
+.....F........                                                           [100%]
+
+================================== FAILURES ===================================
+_________ RunnerTests.test_final_own_failure_overrides_previous_green _________
+tests\knowledge\test_knowledge_policy_reporting.py:257: in test_final_own_failure_overrides_previous_green
+    outcome = self.run_runner("own-final-failure")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\knowledge\test_knowledge_policy_reporting.py:244: in run_runner
+    completed = subprocess.run(
+<user-home>\anaconda3\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<user-home>\anaconda3\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+<user-home>\anaconda3\Lib\subprocess.py:1553: in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+E   FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+_______________ RunnerTests.test_main_push_stays_global_failure _______________
+tests\knowledge\test_knowledge_policy_reporting.py:265: in test_main_push_stays_global_failure
+    outcome = self.run_runner("own-success", "push")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\knowledge\test_knowledge_policy_reporting.py:244: in run_runner
+    completed = subprocess.run(
+<user-home>\anaconda3\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<user-home>\anaconda3\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+<user-home>\anaconda3\Lib\subprocess.py:1553: in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+E   FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+______ RunnerTests.test_missing_final_report_cannot_reuse_previous_green ______
+tests\knowledge\test_knowledge_policy_reporting.py:261: in test_missing_final_report_cannot_reuse_previous_green
+    outcome = self.run_runner("missing-final")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\knowledge\test_knowledge_policy_reporting.py:244: in run_runner
+    completed = subprocess.run(
+<user-home>\anaconda3\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<user-home>\anaconda3\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+<user-home>\anaconda3\Lib\subprocess.py:1553: in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+E   FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+_______ RunnerTests.test_no_early_exit_and_other_pr_failure_only_warns ________
+tests\knowledge\test_knowledge_policy_reporting.py:252: in test_no_early_exit_and_other_pr_failure_only_warns
+    outcome = self.run_runner("own-success")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\knowledge\test_knowledge_policy_reporting.py:244: in run_runner
+    completed = subprocess.run(
+<user-home>\anaconda3\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<user-home>\anaconda3\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+<user-home>\anaconda3\Lib\subprocess.py:1553: in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+E   FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+____________ test_helper_cli_regular_input_help_and_private_errors ____________
+tests\knowledge\test_local_dream_repo_to_skill.py:153: in test_helper_cli_regular_input_help_and_private_errors
+    assert call([str(path)], tmp_path).returncode == 0
+E   AssertionError: assert 1 == 0
+E    +  where 1 = CompletedProcess(args=['<user-home>\\anaconda3\\python.exe', '<base-checkout>\\src\\inferrsi\\knowledge\\data\\...                                   ^^^^^^^^^^^^^\r\nAttributeError: module \'os\' has no attribute \'O_NONBLOCK\'\r\n').returncode
+E    +    where CompletedProcess(args=['<user-home>\\anaconda3\\python.exe', '<base-checkout>\\src\\inferrsi\\knowledge\\data\\...                                   ^^^^^^^^^^^^^\r\nAttributeError: module \'os\' has no attribute \'O_NONBLOCK\'\r\n') = call(['<base-test-temp>\\test_helper_cli_regular_input_0\\synthetic-private-sentinel.json'], WindowsPath('<base-test-temp>/test_helper_cli_regular_input_0'))
+- generated xml file: <validation>\base-platform.xml --
+=========================== short test summary info ===========================
+FAILED tests/knowledge/test_knowledge_policy_reporting.py::RunnerTests::test_final_own_failure_overrides_previous_green
+FAILED tests/knowledge/test_knowledge_policy_reporting.py::RunnerTests::test_main_push_stays_global_failure
+FAILED tests/knowledge/test_knowledge_policy_reporting.py::RunnerTests::test_missing_final_report_cannot_reuse_previous_green
+FAILED tests/knowledge/test_knowledge_policy_reporting.py::RunnerTests::test_no_early_exit_and_other_pr_failure_only_warns
+FAILED tests/knowledge/test_local_dream_repo_to_skill.py::test_helper_cli_regular_input_help_and_private_errors
+======================== 5 failed, 55 passed in 1.30s =========================

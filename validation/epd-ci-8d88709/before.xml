@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="8" failures="2" skipped="0" tests="22" time="6.202" timestamp="2026-11-30T13:41:46.368432+08:00"><testcase classname="tests.apps.test_knowledge_read_ranges" name="test_scoped_empty_checkout_link_is_audit_only" time="0.512"><failure message="KeyError: 'read_args'">tests\apps\test_knowledge_read_ranges.py:128: in test_scoped_empty_checkout_link_is_audit_only
+    argv = [*hit["read_args"], "--resource", "references/empty.md"]
+             ^^^^^^^^^^^^^^^^
+E   KeyError: 'read_args'</failure></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_real_matrix_coordinates_never_cross_resource_rows[ascend-graph-mode-positive0-negative0]" time="0.548"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_real_matrix_coordinates_never_cross_resource_rows[audit-h3-runtime-residency-positive1-negative1]" time="0.000"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_real_matrix_coordinates_never_cross_resource_rows[audit-llama-runtime-state-positive2-negative2]" time="0.000"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_real_matrix_coordinates_never_cross_resource_rows[audit-afd-p2p-exchanges-positive3-negative3]" time="0.000"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_noncovered_owners_keep_their_distinct_states[reason-hopper-kernels-supplementary]" time="0.000"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_noncovered_owners_keep_their_distinct_states[husky-unknown]" time="0.000"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_noncovered_owners_keep_their_distinct_states[audit-fixed-workload-claim-not-applicable]" time="0.000"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_lookup_requires_root_and_registered_path" time="0.000"><error message="failed on setup with &quot;inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed&quot;">tests\knowledge\test_searchspace_index.py:50: in real_index
+    return load_searchspace_index(PROJECT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\inferrsi\knowledge\searchspace_index.py:470: in load_searchspace_index
+    raise StaleSearchspaceIndex("SearchSpace matrix, registry or Skill metadata changed")
+E   inferrsi.knowledge.searchspace_index.StaleSearchspaceIndex: SearchSpace matrix, registry or Skill metadata changed</error></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_only_canonical_candidate_entries_contribute_coordinates" time="0.076" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_index_rejects_stale_matrix_or_registry[changed0]" time="0.051" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_index_rejects_stale_matrix_or_registry[changed1]" time="0.048" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_index_rejects_an_artifact_declaring_another_source" time="0.045" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_verified_sources_do_not_hide_a_wrong_generated_skill_path" time="0.048" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_verified_sources_do_not_hide_forged_coordinates_or_state[coordinate]" time="0.062" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_verified_sources_do_not_hide_forged_coordinates_or_state[state]" time="0.061" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_index_reports_missing_pyyaml_and_regular_find_still_works" time="3.257" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_foreign_supplementary_link_cannot_change_a_registered_skill_state" time="0.068" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_exclusion_metadata_alone_stales_the_index_and_yields_conflict[False]" time="0.104" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_exclusion_metadata_alone_stales_the_index_and_yields_conflict[True]" time="0.097" /><testcase classname="tests.knowledge.test_searchspace_index" name="test_generated_file_matches_canonical_sources" time="0.379"><failure message="assert b'{\n  &quot;schem...]]}\n  }\n}\n' == b'{\n  &quot;schem...]]}\n  }\n}\n'&#10;  &#10;  At index 255 diff: b'7' != b'8'&#10;  Use -v to get more diff">tests\knowledge\test_searchspace_index.py:241: in test_generated_file_matches_canonical_sources
+    assert render_coordinate_index(PROJECT).encode("utf-8") == (PROJECT / INDEX).read_bytes()
+E   assert b'{\n  "schem...]]}\n  }\n}\n' == b'{\n  "schem...]]}\n  }\n}\n'
+E
+E     At index 255 diff: b'7' != b'8'
+E     Use -v to get more diff</failure></testcase><testcase classname="tests.knowledge.test_searchspace_index" name="test_generation_is_checkout_location_independent" time="0.089" /></testsuite></testsuites>

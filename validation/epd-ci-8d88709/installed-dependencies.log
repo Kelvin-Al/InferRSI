@@ -1,0 +1,3 @@
+inferrsi @ file:///<work>/dist/inferrsi-0.1.dev169%2Bg8d887094a-py3-none-any.whl#sha256=a763378128f6420bb1bfbfd022aa32d0de1d98cf13a8ec719970de5db04d1403
+pip==26.1.2
+PyYAML==6.0.4

@@ -1,0 +1,10 @@
+Processing .\dist\inferrsi-0.1.dev169+g8d887094a-py3-none-any.whl
+Collecting PyYAML>=6.0 (from inferrsi==0.1.dev169+g8d887094a)
+  Downloading pyyaml-6.0.4-cp314-cp314-win_amd64.whl.metadata (2.4 kB)
+Downloading pyyaml-6.0.4-cp314-cp314-win_amd64.whl (157 kB)
+Installing collected packages: PyYAML, inferrsi
+
+Successfully installed PyYAML-6.0.4 inferrsi-0.1.dev169+g8d887094a
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3
+[notice] To update, run: <work>\installed\Scripts\python.exe -m pip install --upgrade pip

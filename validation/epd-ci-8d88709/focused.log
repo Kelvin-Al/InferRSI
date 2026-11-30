@@ -1,0 +1,74 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.0.3, pluggy-1.6.0
+rootdir: <work>\source
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 252 items
+
+tests\knowledge\test_knowledge_contract.py ..............                [  5%]
+tests\knowledge\test_knowledge_find.py ................................. [ 18%]
+........................................                                 [ 34%]
+tests\knowledge\test_skill_index.py ..........                           [ 38%]
+tests\knowledge\test_searchspace_index.py .....................          [ 46%]
+tests\knowledge\test_find_searchspace.py ........................        [ 56%]
+tests\knowledge\test_find_searchspace_display.py ......                  [ 58%]
+tests\knowledge\test_skill_coverage_view.py ..................           [ 65%]
+tests\apps\test_knowledge_read_ranges.py ........                        [ 69%]
+tests\apps\test_mindie_context.py .....................                  [ 77%]
+tests\apps\test_mindie_project.py .                                      [ 77%]
+tests\apps\test_mindie_runtime.py FFFFFFF............................... [ 92%]
+..................                                                       [100%]
+
+================================== FAILURES ===================================
+_________ test_native_find_imports_only_the_observed_navigation[hits] _________
+tests\apps\test_mindie_runtime.py:319: in test_native_find_imports_only_the_observed_navigation
+    (tmp_path / "knowledge").rename(tmp_path / "moved-catalog")
+<user-home>\anaconda3\Lib\pathlib\__init__.py:1076: in rename
+    os.rename(self, target)
+E   PermissionError: [WinError 5] 拒绝访问。: '<focused-test-temp>\\test_native_find_imports_only_0\\knowledge' -> '<focused-test-temp>\\test_native_find_imports_only_0\\moved-catalog'
+________ test_native_find_imports_only_the_observed_navigation[legacy] ________
+tests\apps\test_mindie_runtime.py:319: in test_native_find_imports_only_the_observed_navigation
+    (tmp_path / "knowledge").rename(tmp_path / "moved-catalog")
+<user-home>\anaconda3\Lib\pathlib\__init__.py:1076: in rename
+    os.rename(self, target)
+E   PermissionError: [WinError 5] 拒绝访问。: '<focused-test-temp>\\test_native_find_imports_only_1\\knowledge' -> '<focused-test-temp>\\test_native_find_imports_only_1\\moved-catalog'
+________ test_native_find_imports_only_the_observed_navigation[empty] _________
+tests\apps\test_mindie_runtime.py:319: in test_native_find_imports_only_the_observed_navigation
+    (tmp_path / "knowledge").rename(tmp_path / "moved-catalog")
+<user-home>\anaconda3\Lib\pathlib\__init__.py:1076: in rename
+    os.rename(self, target)
+E   PermissionError: [WinError 5] 拒绝访问。: '<focused-test-temp>\\test_native_find_imports_only_2\\knowledge' -> '<focused-test-temp>\\test_native_find_imports_only_2\\moved-catalog'
+______ test_native_find_imports_only_the_observed_navigation[truncated] _______
+tests\apps\test_mindie_runtime.py:319: in test_native_find_imports_only_the_observed_navigation
+    (tmp_path / "knowledge").rename(tmp_path / "moved-catalog")
+<user-home>\anaconda3\Lib\pathlib\__init__.py:1076: in rename
+    os.rename(self, target)
+E   PermissionError: [WinError 5] 拒绝访问。: '<focused-test-temp>\\test_native_find_imports_only_3\\knowledge' -> '<focused-test-temp>\\test_native_find_imports_only_3\\moved-catalog'
+______ test_native_find_imports_only_the_observed_navigation[incomplete] ______
+tests\apps\test_mindie_runtime.py:319: in test_native_find_imports_only_the_observed_navigation
+    (tmp_path / "knowledge").rename(tmp_path / "moved-catalog")
+<user-home>\anaconda3\Lib\pathlib\__init__.py:1076: in rename
+    os.rename(self, target)
+E   PermissionError: [WinError 5] 拒绝访问。: '<focused-test-temp>\\test_native_find_imports_only_4\\knowledge' -> '<focused-test-temp>\\test_native_find_imports_only_4\\moved-catalog'
+______ test_native_find_imports_only_the_observed_navigation[malformed] _______
+tests\apps\test_mindie_runtime.py:319: in test_native_find_imports_only_the_observed_navigation
+    (tmp_path / "knowledge").rename(tmp_path / "moved-catalog")
+<user-home>\anaconda3\Lib\pathlib\__init__.py:1076: in rename
+    os.rename(self, target)
+E   PermissionError: [WinError 5] 拒绝访问。: '<focused-test-temp>\\test_native_find_imports_only_5\\knowledge' -> '<focused-test-temp>\\test_native_find_imports_only_5\\moved-catalog'
+________ test_native_find_imports_only_the_observed_navigation[failed] ________
+tests\apps\test_mindie_runtime.py:319: in test_native_find_imports_only_the_observed_navigation
+    (tmp_path / "knowledge").rename(tmp_path / "moved-catalog")
+<user-home>\anaconda3\Lib\pathlib\__init__.py:1076: in rename
+    os.rename(self, target)
+E   PermissionError: [WinError 5] 拒绝访问。: '<focused-test-temp>\\test_native_find_imports_only_6\\knowledge' -> '<focused-test-temp>\\test_native_find_imports_only_6\\moved-catalog'
+---- generated xml file: <validation>\focused.xml -----
+=========================== short test summary info ===========================
+FAILED tests/apps/test_mindie_runtime.py::test_native_find_imports_only_the_observed_navigation[hits]
+FAILED tests/apps/test_mindie_runtime.py::test_native_find_imports_only_the_observed_navigation[legacy]
+FAILED tests/apps/test_mindie_runtime.py::test_native_find_imports_only_the_observed_navigation[empty]
+FAILED tests/apps/test_mindie_runtime.py::test_native_find_imports_only_the_observed_navigation[truncated]
+FAILED tests/apps/test_mindie_runtime.py::test_native_find_imports_only_the_observed_navigation[incomplete]
+FAILED tests/apps/test_mindie_runtime.py::test_native_find_imports_only_the_observed_navigation[malformed]
+FAILED tests/apps/test_mindie_runtime.py::test_native_find_imports_only_the_observed_navigation[failed]
+================== 7 failed, 245 passed in 162.23s (0:02:42) ==================
